@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="account_reports.partner_ledger_report" model="account.report">
+        <field name="column_ids">
+            <record id="partner_ledger_report_foreign_debt" model="account.report.column">
+                <field name="name">Foreign Debt</field>
+                <field name="expression_label">amount_currency_debit</field>
+                <field name="figure_type">monetary</field>
+            </record>
+            <record id="partner_ledger_report_foreign_credit" model="account.report.column">
+                <field name="name">Foreign Credit</field>
+                <field name="expression_label">amount_currency_credit</field>
+                <field name="figure_type">monetary</field>
+            </record>
+            <record id="partner_ledger_report_foreign_balance" model="account.report.column">
+                <field name="name">Foreign Balance</field>
+                <field name="expression_label">amount_currency_balance</field>
+                <field name="figure_type">monetary</field>
+            </record>
+        </field>
+    </record>
+</odoo>
